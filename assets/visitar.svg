@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="46" viewBox="0 0 246 46">
+<title>Visitar o site de Clínica SevenUp</title>
+<rect x=".5" y=".5" width="245" height="45" rx="3" fill="#60321c" stroke="#e1c9aa"/>
+<path d="M19 25 Q30 24 30 12 Q19 13 19 25 M19 25 Q19 17 12 16 Q12 24 19 25" stroke="#e1c9aa" fill="none" stroke-width="2" stroke-linecap="round"/>
+<text x="121" y="28" text-anchor="middle" font-family="Georgia" font-size="13" letter-spacing="1.6" fill="#fff7ea">VISITAR O SITE</text>
+<path d="M210 28l10-10m-10 0h10v10" stroke="#fff7ea" stroke-width="1.7" fill="none"/>
+</svg>
